@@ -1,3 +1,6 @@
+
+/* IDENTIDADE VISUAL — PORTFÓLIO RAFAELLA */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,179 +13,181 @@ html {
 
 body {
     background-color: #e9e1d4;
-    color: #29251f;
+    color: #302820;
     font-family: Georgia, serif;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
+/* NAVEGAÇÃO */
+
 header {
-    padding: 25px 8%;
+    padding: 22px 8%;
     border-bottom: 1px solid #c9bfae;
 }
 
 nav {
     display: flex;
     justify-content: flex-end;
-    gap: 30px;
+    gap: 32px;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: #29251f;
+    color: #514638;
     text-decoration: none;
-    font-size: 14px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
+nav a:hover {
+    color: #a16f4c;
+}
+
+/* CONTEÚDO */
+
+main {
+    width: 84%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 90px 0;
+    border-bottom: 1px solid #c9bfae;
+}
+
+/* TÍTULOS */
+
+h1 {
+    font-size: clamp(48px, 8vw, 88px);
+    font-weight: normal;
+    line-height: 1.05;
+    letter-spacing: -3px;
+}
+
+h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 16px;
+    color: #65594c;
+    max-width: 720px;
+    margin-bottom: 18px;
+}
+
+/* ABERTURA */
+
 #inicio {
-    min-height: 75vh;
-    padding: 130px 12%;
+    min-height: 580px;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
-#inicio h1 {
-    font-size: 76px;
-    font-weight: normal;
+.hero-text {
+    max-width: 850px;
+}
+
+.hero-text p {
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+.hero-text img {
+    width: 190px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 2px;
+    margin-top: 35px;
+}
+
+/* PROJETOS */
+
+article {
+    background-color: #f3eee6;
+    padding: 30px;
+    margin: 22px 0;
+    border: 1px solid #d8cdbd;
+    transition: transform 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-4px);
+}
+
+article a {
+    color: #8b6245;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* VÍDEOS */
+
+.video-card img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
     margin: 20px 0;
 }
 
-#inicio h2 {
-    font-size: 27px;
-    font-weight: normal;
+.video-card span {
+    display: inline-block;
+    margin-top: 8px;
 }
 
-#inicio p {
-    max-width: 600px;
-    margin-bottom: 15px;
-}
+/* CONTATO */
 
-section:not(#inicio) {
-    padding: 90px 12%;
-    border-top: 1px solid #c9bfae;
-}
-
-section h2 {
-    font-size: 38px;
-    font-weight: normal;
-    margin-bottom: 25px;
-}
-
-article {
-    padding: 25px 0;
-    border-bottom: 1px solid #c9bfae;
-}
-
-article h3 {
-    font-size: 23px;
-    font-weight: normal;
+#contato {
+    padding-bottom: 110px;
 }
 
 footer {
-    padding: 30px 12%;
+    padding: 30px 8%;
+    color: #786b5c;
     font-size: 13px;
-}
-#inicio > a {
-    display: inline-block;
-    width: fit-content;
-    margin-top: 25px;
-    padding: 12px 25px;
-    border: 1px solid #29251f;
-    color: #29251f;
-    text-decoration: none;
-    font-size: 14px;
-    transition: 0.3s;
+    text-align: center;
 }
 
-#inicio > a:hover {
-    background-color: #29251f;
-    color: #e9e1d4;
-}
-#inicio img {
-    width: 280px;
-    height: 360px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 4px;
-    margin-top: 25px;
-}
-#inicio {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 60px;
-}
+/* CELULAR */
 
-.hero-text {
-    flex: 1;
-}
+@media (max-width: 700px) {
+    main {
+        width: 88%;
+    }
 
-#inicio img {
-    width: 320px;
-    height: 420px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 4px;
-    margin-top: 0;
-}
-#sobre p {
-    max-width: 850px;
-    margin-bottom: 18px;
-    line-height: 1.9;
-}
-/* CARTÕES DE PROJETOS */
+    section {
+        padding: 60px 0;
+    }
 
-#projetos article {
-    padding: 30px;
-    margin: 25px 0;
-    border: 1px solid #c9bdad;
-    background-color: rgba(255, 255, 255, 0.25);
-    transition: 0.3s ease;
-}
+    nav {
+        justify-content: center;
+        gap: 16px;
+    }
 
-#projetos article:hover {
-    transform: translateY(-4px);
-    background-color: rgba(255, 255, 255, 0.5);
-}
+    h2 {
+        font-size: 30px;
+    }
 
-#projetos article h3 {
-    font-size: 25px;
-    font-weight: normal;
-    margin-bottom: 12px;
-}
-
-#projetos article p {
-    font-size: 16px;
-    margin-bottom: 18px;
-    line-height: 1.7;
-}
-
-#projetos article a {
-    color: #66513e;
-    font-size: 14px;
-    text-decoration: none;
-    border-bottom: 1px solid #66513e;
-    padding-bottom: 3px;
-}
-
-/* VÍDEOS E APRESENTAÇÕES */
-
-#audiovisual {
-    padding: 80px 10%;
-}
-
-#audiovisual article {
-    margin-top: 35px;
-    padding: 25px;
-    border: 1px solid #d8cfc2;
-    background-color: rgba(255, 255, 255, 0.25);
-}
-
-#audiovisual iframe {
-    width: 100%;
-    max-width: 700px;
-    aspect-ratio: 16 / 9;
-    border: none;
-    display: block;
-    margin-top: 18px;
+    article {
+        padding: 22px;
+    }
 }
