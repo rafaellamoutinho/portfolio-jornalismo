@@ -294,7 +294,7 @@ footer {
 /* Layout audiovisual */
 .audiovisual-layout {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 90px;
+    grid-template-columns: minmax(0, 1fr) 55px;
     gap: 40px;
     align-items: start;
 }
@@ -304,26 +304,26 @@ footer {
 }
 
 .audiovisual-foto {
-    width: 90%;
+    width: 55%;
     margin-top: 20px;
 }
 
 .audiovisual-foto img {
     display: block;
-    width: 90%;
+    width: 55%;
     height: auto;
     object-fit: contain;
     border-radius: 8px;
 }
 
 /* Ajuste para celulares */
-@media (max-width: 760px) {
+@media (max-width: 320px) {
     .audiovisual-layout {
         grid-template-columns: 1fr;
     }
 
     .audiovisual-foto {
-        max-width: 320px;
+        max-width: 55px;
         margin: 20px auto 0;
     }
 }
