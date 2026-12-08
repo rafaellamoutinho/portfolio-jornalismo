@@ -294,7 +294,7 @@ footer {
 /* Layout audiovisual */
 .audiovisual-layout {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 280px;
+    grid-template-columns: minmax(0, 1fr) 90px;
     gap: 40px;
     align-items: start;
 }
@@ -304,13 +304,13 @@ footer {
 }
 
 .audiovisual-foto {
-    width: 100%;
+    width: 90%;
     margin-top: 20px;
 }
 
 .audiovisual-foto img {
     display: block;
-    width: 100%;
+    width: 90%;
     height: auto;
     object-fit: contain;
     border-radius: 8px;
