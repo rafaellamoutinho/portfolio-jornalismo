@@ -327,3 +327,22 @@ footer {
         margin: 20px auto 0;
     }
 }
+#audiovisual .audiovisual-foto {
+    width: 40px !important;
+    max-width: 40px !important;
+    justify-self: end;
+}
+
+#audiovisual .audiovisual-foto img {
+    width: 40px !important;
+    max-width: 40px !important;
+    height: auto !important;
+    display: block;
+}
+
+@media (max-width: 760px) {
+    #audiovisual .audiovisual-foto {
+        width: 40px !important;
+        max-width: 40px !important;
+    }
+}
